@@ -1,0 +1,7 @@
+metric,value
+Records after cleaning,959.0
+Exact duplicate rows removed,0.0
+Crisp/fuzzy category agreement (%),56.621480709071946
+Mean crisp score,1.6746611053180396
+Mean fuzzy score,44.63786049140074
+Correlation of model scores,0.7071455010502988

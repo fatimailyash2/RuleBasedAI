@@ -1,0 +1,960 @@
+food,crisp_score,crisp_category,crisp_positive_rules,crisp_cautions
+Falafel,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Sautéed Apple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Chicken kebab, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Steamed Blueberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Apple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Avocado,2,Moderate,Higher fibre; Lower sugar,No caution rule triggered
+Steamed Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Fig,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Chicken soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Bell pepper,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Lime,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Watercress,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Asparagus,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Brown rice, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Butter beans, cooked",-1,Limit,Lower sugar,Higher energy; Higher saturated fat
+Fruit salad,1,Moderate,Lower sugar,No caution rule triggered
+Roasted Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Pomelo,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Low-fat milk,1,Moderate,Lower sugar,No caution rule triggered
+Hazelnuts,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Buckwheat, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+"Amaranth, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Lean beef, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Boiled Blackberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Plain coconut yogurt,1,Moderate,Higher fibre; Lower sodium,Higher saturated fat
+Steamed Lime,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Granola,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Boiled Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Whole milk,0,Moderate,No positive rule triggered,No caution rule triggered
+Tomato soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Coleslaw,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Soybeans, cooked",4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Oats, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Kale,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Chicken liver, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Chana masala,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Butternut squash,0,Moderate,Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Baked Apricot,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Oatmeal, prepared",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Dried Apple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Tahini,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+"Lamb kebab, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Vegetable soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Mujadara,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Star fruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Eggplant,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Mung beans, cooked",4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Gooseberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Avocado,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Beef stew,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Pine nuts,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Grilled Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Watermelon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Tilapia, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Roasted Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Fig,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Blueberry,1,Moderate,Lower saturated fat,No caution rule triggered
+Cauliflower,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Radish,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Blueberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Trout, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Pomegranate,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Feta cheese,1,Moderate,Lower sodium,No caution rule triggered
+"Egg white, cooked",4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Peas,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Corn,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Raw Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sautéed Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Persimmon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Turnip,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Banana,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Green peas, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Steamed Apricot,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sautéed Avocado,3,Recommended,Higher fibre; Lower sugar; Lower sodium,No caution rule triggered
+Red cabbage,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Kiwi,1,Moderate,Lower saturated fat,No caution rule triggered
+"Black-eyed peas, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Parsnip,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Vegetable pizza,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Salsa,0,Moderate,Lower sugar,Higher sodium
+"Squid, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Onion,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Vegetable stew,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Bulgur, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Cantaloupe,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Couscous, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Dried Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Raw Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Spinach,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Whole-wheat pasta, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Bok choy,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Navy beans, cooked",5,Recommended,Higher protein; Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Plain soy milk,-1,Limit,No positive rule triggered,Higher saturated fat
+Tangerine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Greek yogurt, plain",0,Moderate,No positive rule triggered,No caution rule triggered
+Mashed potato,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Sautéed Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Banana,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Chicken thigh, roasted",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+"Omelette, plain",2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+Boiled Apple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sourdough bread,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Rolled oats, dry",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Buttermilk,0,Moderate,Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Grilled Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Beef mince, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Baked Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Corn tortilla,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Butter,-1,Limit,Lower sugar,Higher energy; Higher saturated fat
+Raw Guava,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Hummus, prepared",1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Chia seeds,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Guacamole,0,Moderate,Lower sugar,Higher sodium
+Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Stuffed grape leaves,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Sautéed Blueberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Plain yogurt,1,Moderate,Lower sodium,No caution rule triggered
+Ricotta cheese,1,Moderate,Lower sodium,No caution rule triggered
+Beef shawarma,1,Moderate,Lower sugar,No caution rule triggered
+Parmesan cheese,1,Moderate,Lower sodium,No caution rule triggered
+"Pork loin, cooked",2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+Raw Lime,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Guava,1,Moderate,Lower saturated fat,No caution rule triggered
+Baked Mango,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Almond butter,0,Moderate,Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+"Semolina, dry",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Nectarine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted mixed vegetables,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+"Cannellini beans, cooked",4,Recommended,Higher protein; Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+"Haddock, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Grilled Banana,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Herring, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Boiled Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Lime,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Cantaloupe,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Cheddar cheese,1,Moderate,Lower sodium,No caution rule triggered
+Sautéed Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Oysters, cooked",4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Raspberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Beef steak, grilled",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Naan,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Lamb, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Plum,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sautéed Kiwi,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sautéed Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Polenta, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Anchovies, canned",4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Whole-wheat bread,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Baked Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Kefir, plain",1,Moderate,Lower sodium,No caution rule triggered
+Roasted Banana,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Cabbage,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+"Rice noodles, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Cottage cheese,0,Moderate,No positive rule triggered,No caution rule triggered
+Mushroom,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Steamed Kiwi,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sunflower seeds,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Pumpkin seeds,1,Moderate,Higher protein; Higher fibre; Lower sodium,Higher energy; Higher saturated fat
+Steamed Cantaloupe,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Chicken shawarma,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Clams, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Greek salad,0,Moderate,Lower sugar,Higher sodium
+Sautéed Blackberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Leek,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Red lentils, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+"Prawns, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+"Barley, cooked",3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Potato salad,0,Moderate,Lower sugar,Higher sodium
+"Potato, baked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Boiled Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Raw Blueberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Raw Mango,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Mango,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Raw Apple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Fig,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Venison, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Raw Apricot,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Brazil nuts,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Roasted Apricot,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sautéed Apricot,1,Moderate,Lower saturated fat,No caution rule triggered
+"White rice, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Boiled Cantaloupe,1,Moderate,Lower saturated fat,No caution rule triggered
+Grilled Apricot,1,Moderate,Lower saturated fat,No caution rule triggered
+Sautéed Fig,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Passion fruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Chickpeas, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+"Edamame, cooked",4,Recommended,Higher protein; Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Sautéed Banana,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Vegetable spring roll,0,Moderate,Lower sugar,Higher sodium
+Dried Cantaloupe,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Oat milk,1,Moderate,Lower sodium,No caution rule triggered
+Pita bread,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Baked Kiwi,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Duck breast, cooked",2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+Raw Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Raw Fig,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Chicken Caesar salad,1,Moderate,Higher protein; Lower sugar,Higher sodium
+Steamed Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Skim milk,1,Moderate,Lower sodium,No caution rule triggered
+French fries,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Pumpkin,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Artichoke,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Mango,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Split peas, cooked",4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Ghee,-1,Limit,Lower sugar,Higher energy; Higher saturated fat
+Roasted Blackberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Avocado,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Sardines, canned",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Dried Fig,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Lime,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Scallops, cooked",4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Tofu, firm",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+"Lean bison, cooked",2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+Papaya,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Orange,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Flaxseeds,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Baked Blackberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Vegetable biryani,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Guava,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Lettuce,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Guava,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Mussels, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+"Sea bass, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Tabbouleh,1,Moderate,Lower sugar,No caution rule triggered
+Rye bread,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Margherita pizza,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Sautéed Cantaloupe,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Blackberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sautéed Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Snow peas,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Coconut, fresh",-1,Limit,Lower sodium,Higher energy; Higher saturated fat
+Apple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Blackberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Cod, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+"Pancake, plain",0,Moderate,Lower sugar,Higher sodium
+Baked Lime,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Soursop,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Avocado,3,Recommended,Higher fibre; Lower sugar; Lower sodium,No caution rule triggered
+"Pasta, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Dried Avocado,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Kiwi,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Coconut, dried",0,Moderate,Higher fibre; Lower sodium,Higher energy; Higher saturated fat
+Cucumber,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Apple,1,Moderate,Lower saturated fat,No caution rule triggered
+White bread,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Macaroni and cheese,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+Grilled Blackberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Apricot,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Kiwi,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Portobello mushroom,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Minestrone soup,0,Moderate,Lower sugar,Higher sodium
+Grilled Fig,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Mango,1,Moderate,Lower saturated fat,No caution rule triggered
+Sautéed Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Green bean,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Blueberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Adzuki beans, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Boiled Apricot,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Chicken curry,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Tuna, cooked",4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Mackerel, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Dragon fruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Guava,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Yam,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Fennel,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Pineapple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Broccoli,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Bean chili,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+Grilled Apple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Sweet potato,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Crab, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Lentil soup,0,Moderate,Lower sugar,Higher sodium
+Almonds,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Roasted Avocado,3,Recommended,Higher fibre; Lower sugar; Lower sodium,No caution rule triggered
+Raw Kiwi,3,Recommended,Higher fibre; Lower sodium; Lower saturated fat,No caution rule triggered
+Hummus,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Sautéed Lime,3,Recommended,Higher fibre; Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Zucchini,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Falafel wrap,0,Moderate,Lower sugar,Higher sodium
+"Shrimp, cooked",3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+Chicken pasta,0,Moderate,Lower sugar,Higher sodium
+Dried Blueberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Guava,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Blackberry,1,Moderate,Lower saturated fat,No caution rule triggered
+"Wild rice, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Lychee,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Pistachios,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+"Lobster, cooked",4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Mozzarella cheese,1,Moderate,Lower sodium,No caution rule triggered
+Raw Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Kidney beans, cooked",5,Recommended,Higher protein; Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Strawberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Cream cheese,0,Moderate,No positive rule triggered,No caution rule triggered
+Sautéed Guava,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Banana,1,Moderate,Lower saturated fat,No caution rule triggered
+Pecans,1,Moderate,Higher protein; Higher fibre; Lower sodium,Higher energy; Higher saturated fat
+Boiled Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Tuna sandwich,0,Moderate,Lower sugar,Higher sodium
+Dried Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Mango,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Apricot,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Quinoa, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Raw Cantaloupe,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Jackfruit,3,Recommended,Higher fibre; Lower sodium; Lower saturated fat,No caution rule triggered
+Cashews,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+"Farro, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Pork chop, cooked",2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+Roast beef,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Edamame,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Turkey mince, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Baked Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Chicken biryani,0,Moderate,Lower sugar,Higher sodium
+Raw Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Celery,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Roasted Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Fig,1,Moderate,Lower saturated fat,No caution rule triggered
+Sesame seeds,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+"Black beans, cooked",3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Steamed Date,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Pear,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Mulberry,1,Moderate,Lower saturated fat,No caution rule triggered
+"Millet, cooked",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Raw Blackberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Beef liver, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Grilled Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Cherry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Peanut butter,0,Moderate,Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Steamed Banana,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Plantain,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Smoked turkey,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Okra,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Steamed Avocado,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Chicken sandwich,1,Moderate,Lower sugar,No caution rule triggered
+Peach,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Walnuts,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher saturated fat
+Baked Cantaloupe,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Turkey breast, roasted",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+"Veal, cooked",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Carrot,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+"Salmon, cooked",4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Lime,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Unsweetened almond milk,1,Moderate,Lower sodium,No caution rule triggered
+Bran flakes,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Shiitake mushroom,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Guava,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Chicken breast, roasted",3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+Sautéed Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Baked Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Romaine lettuce,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Banana,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Peanuts,1,Moderate,Higher protein; Higher fibre; Lower sodium,Higher energy; Higher saturated fat
+Baked Blueberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Baba ganoush,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+"Crackers, whole-grain",2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+"Whole egg, boiled",2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+Roasted Lime,1,Moderate,Lower saturated fat,No caution rule triggered
+Raw Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Cranberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Boiled Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Whole-wheat tortilla,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+Raw Banana,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grapefruit,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grilled Cantaloupe,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Apple,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Pinto beans, cooked",4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Rice cake,3,Recommended,Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+Brussels sprouts,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Kiwi,1,Moderate,Lower saturated fat,No caution rule triggered
+Lemon,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+"Egg yolk, cooked",1,Moderate,Higher protein; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Boiled Blueberry,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Beetroot,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Raw Avocado,3,Recommended,Higher fibre; Lower sugar; Lower sodium,No caution rule triggered
+Grilled Mango,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Steamed Fig,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Chard,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Dried Guava,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Tomato,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+"Lentils, cooked",4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Tempeh,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Macadamia nuts,2,Moderate,Higher protein; Higher fibre; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+Roasted Kiwi,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Grape,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+Garlic,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+Raw Clementine,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+cream cheese,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+neufchatel cheese,0,Moderate,Lower sugar,Higher saturated fat
+requeijao cremoso light catupiry,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+ricotta cheese,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+cream cheese low fat,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+cream cheese fat free,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+gruyere cheese,0,Moderate,Lower sugar,Higher saturated fat
+cheddar cheese,0,Moderate,Lower sugar,Higher saturated fat
+parmesan cheese,1,Moderate,Lower sugar,No caution rule triggered
+romano cheese,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+parmesan cheese grated,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+port salut cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+swiss cheese,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+goat cheese hard,1,Moderate,Lower sugar; Lower sodium,Higher saturated fat
+gouda cheese,1,Moderate,Lower sugar,No caution rule triggered
+pepper jack cheese lucerne,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+caraway cheese,0,Moderate,Lower sugar,Higher saturated fat
+gjetost cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+tilsit cheese,0,Moderate,Lower sugar,Higher saturated fat
+goat cheese,1,Moderate,Lower sugar; Lower sodium,Higher saturated fat
+brick cheese,0,Moderate,Lower sugar,Higher saturated fat
+asadero cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+camembert cheese,1,Moderate,Lower sugar,No caution rule triggered
+provolone cheese reduced fat,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+roquefort cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+queso blanco cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+queso seco cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+goat cheese soft,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+mozzarella cheese,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+chihuahua cheese,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+limburger cheese,1,Moderate,Lower sugar,No caution rule triggered
+muenster cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+queso fresco cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+brie cheese,0,Moderate,Lower sugar,Higher saturated fat
+pimento cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+mexican cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+feta cheese,1,Moderate,Lower sugar,No caution rule triggered
+mozzarella cheese fat free,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+provolone cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+anejo cheese,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+honey,1,Moderate,Lower sodium; Lower saturated fat,Higher sugar
+apple butter,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+fruit jam,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+chocolate hazelnut spread,0,Moderate,Lower sodium,Higher saturated fat
+peanut butter,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+peanut spread,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+chicken spread,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+cheese spread,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+tahini,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+orange marmalade,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+american cheese spread,1,Moderate,Lower sugar,No caution rule triggered
+apricot jam,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+chunky peanut butter,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+ham and cheese spread,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+chicken and rice casserole homade,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+picnic loaf,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+corn tamale,-1,Limit,Higher fibre,Higher energy; Higher sodium
+baked potato with cheese sauce bacon,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+chinese egg roll,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+butter croissant,-1,Limit,No positive rule triggered,Higher saturated fat
+enchilada with cheese beef,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+corned beef hash with potatoes,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+biscuit with egg cheese bacon,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+bagel with ham egg cheese,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+quesadilla with chicken,0,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+corn rice,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+kung pao chicken,-2,Limit,Higher protein; Higher fibre,Higher energy; Higher sugar; Higher sodium; Higher saturated fat
+beef empanada,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+frijoles with cheese,1,Moderate,Higher protein; Lower sugar,Higher sodium
+burrito with beef,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+crispy chicken sandwich,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+enchilada with cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+pork egg roll,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+corn on the cob with butter,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+pancakes with butter syrup,0,Moderate,Lower sugar,Higher sodium
+burrito with beans,0,Moderate,Lower sugar,Higher sodium
+scrambled eggs,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+baked potato with sour cream,-1,Limit,Lower sugar,Higher energy; Higher saturated fat
+turkey and gravy,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+chicken egg roll,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+vegetable egg roll,1,Moderate,Lower saturated fat,No caution rule triggered
+ham cheese roll,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+biscuit with ham,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+lemon chicken,-2,Limit,Higher protein; Higher fibre,Higher energy; Higher sugar; Higher sodium; Higher saturated fat
+hummus,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium
+croissant with egg cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+enchirito with cheese beef beans,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+sweet sour pork,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+crab cake,1,Moderate,Higher protein; Lower sugar,Higher sodium
+egg dinner roll,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+english muffin with egg cheese sausage,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+buttermilk pancakes,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+omelet,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+taco with chicken cheese lettuce,1,Moderate,Higher protein; Lower sugar,Higher sodium
+spinach souffle,0,Moderate,Higher protein; Lower sugar,Higher sodium; Higher saturated fat
+english muffin with cheese sausage,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+potato gratin,0,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+biscuit with egg,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+french fries deep fried,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sweet sour chicken,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+burrito with beans beef,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+nachos with cinnamon sugar,-1,Limit,Lower sugar,Higher energy; Higher saturated fat
+arroz con grandules,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+chili con carne,2,Moderate,Higher protein; Higher fibre; Lower sugar,Higher sodium
+arroz con abichuelas,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+biscuit with sausage,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+vegetarian stew,1,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy; Higher sodium
+chicken sandwich with cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+biscuit with egg steak,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+taco salad,0,Moderate,Higher protein; Lower sugar,Higher sodium; Higher saturated fat
+succotash,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+nachos with cheese jalapeno peppers,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+biscuit with egg ham,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+ladyfingers,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+mozzarella steak fried,1,Moderate,Lower sugar,No caution rule triggered
+tamale navajo,2,Moderate,Higher protein; Higher fibre; Lower sugar,Higher sodium
+blueberry pancakes,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+chimichanga with beef cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+egg cheese sandwich,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+biscuit with egg bacon,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+pupusas con queso,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher sodium; Higher saturated fat
+apple croissant,1,Moderate,Lower sugar,No caution rule triggered
+refried red beans,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium
+tostada with guacamole,1,Moderate,Lower sugar,No caution rule triggered
+chicken sandwich,-1,Limit,Higher protein,Higher energy; Higher sodium
+fried rice,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+pupusas del cerdo,2,Moderate,Higher protein; Higher fibre; Lower sugar,Higher sodium
+turkey pot pie,0,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+cheese croissant,-2,Limit,No positive rule triggered,Higher energy; Higher saturated fat
+chimichanga with beef,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+french toast with butter,1,Moderate,Lower sugar,No caution rule triggered
+ham egg cheese sandwich,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+english muffin with butter,1,Moderate,Lower sugar,No caution rule triggered
+savoury noodle one pan dinner tandaco,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+ham cheese sandwich,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+sweet gefilte fish,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+poached egg,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+tostada with beef cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+tostada with beans cheese,-1,Limit,Lower sugar,Higher sodium; Higher saturated fat
+pork tamale,2,Moderate,Higher protein; Higher fibre; Lower sugar,Higher sodium
+nachos with cheese,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+pulled pork in barbecue sauce,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sugar; Higher sodium
+baked potato with cheese sauce,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+baked beans,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium
+arroz con frijoles,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+taco with beef cheese lettuce,1,Moderate,Lower sugar,No caution rule triggered
+burrito with beans cheese beef,0,Moderate,Lower sugar,Higher sodium
+egg mix,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+falafel,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+taco salad with chili con carne,1,Moderate,Higher protein; Lower sugar,Higher sodium
+wonton wrappers,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+hushpuppies,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium
+chicken pot pie,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+general tsos chicken,-2,Limit,Higher protein; Higher fibre,Higher energy; Higher sugar; Higher sodium; Higher saturated fat
+burrito with beans cheese,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium
+vegetarian fillets,3,Recommended,Higher protein; Higher fibre; Lower sugar,No caution rule triggered
+biscuit with egg sausage,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+chicken chow mein,0,Moderate,Higher protein; Higher fibre,Higher energy; Higher sodium
+fruit burrito,1,Moderate,Lower sugar,No caution rule triggered
+arroz con leche,-2,Limit,No positive rule triggered,Higher energy; Higher sugar
+caramel custard flan,-2,Limit,Higher protein,Higher energy; Higher sugar; Higher saturated fat
+gelatin dessert,0,Moderate,Lower saturated fat,Higher sugar
+chocolate milk dessert,1,Moderate,Lower sodium; Lower saturated fat,Higher sugar
+chocolate mousse,-2,Limit,Lower sodium,Higher energy; Higher sugar; Higher saturated fat
+dulce de leche,2,Moderate,Lower sodium; Lower saturated fat,No caution rule triggered
+apple crisp,-1,Limit,Higher fibre; Lower saturated fat,Higher energy; Higher sugar; Higher sodium
+spinach spaghetti cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+corn pasta cooked,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+spaghetti with meat sauce,2,Moderate,Higher protein; Higher fibre; Lower saturated fat,Higher sodium
+pasta with meatballs in tomato sauce,1,Moderate,Higher protein; Higher fibre,Higher sodium
+cheese tortellini,1,Moderate,Higher protein; Lower sugar,Higher energy
+pasta with sliced franks in tomato sauce,1,Moderate,Higher protein; Higher fibre,Higher sodium
+lasagna,0,Moderate,Lower sugar,Higher sodium
+macaroni cheese,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+vegetable lasagna,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+spinach egg noodles cooked,4,Recommended,Higher fibre; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+cheese lasagna,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+pasta with tomato sauce,0,Moderate,Lower saturated fat,Higher sodium
+spinach pasta cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+vegetable chicken soup,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+bean ham soup,2,Moderate,Higher protein; Higher fibre; Lower saturated fat,Higher sodium
+cream of chicken soup,0,Moderate,Lower sugar,Higher sodium
+tomato soup canned,-1,Limit,Lower saturated fat,Higher sugar; Higher sodium
+egg drop soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+scotch broth,2,Moderate,Higher protein; Higher fibre; Lower sugar,Higher sodium
+cream of onion soup,-1,Limit,No positive rule triggered,Higher sodium
+chicken broth dry,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+vegetable soup with beef broth,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+chili with beans canned,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher sodium; Higher saturated fat
+beef noodle soup,-1,Limit,No positive rule triggered,Higher sodium
+consomme dry,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+chicken mushroom soup,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+beef vegetable soup,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+black bean soup,2,Moderate,Higher protein; Higher fibre; Lower saturated fat,Higher sodium
+split pea soup with ham bacon,3,Recommended,Higher protein; Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+cream of mushroom soup,0,Moderate,Lower sugar,Higher sodium
+green pea soup,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sugar; Higher sodium
+chicken broth soup,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+chicken mushroom chowder soup,0,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+chicken dumplings soup,1,Moderate,Higher protein; Lower sugar,Higher sodium
+chicken vegetable soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+turkey vegetable soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+wonton soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+beef stock,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+mushroom barley soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+gazpacho soup,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+beef mushroom soup,1,Moderate,Higher protein; Lower sugar,Higher sodium
+chicken rice soup,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+pepperpot soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+vegetable soup,0,Moderate,Lower saturated fat,Higher sodium
+chili beef soup,0,Moderate,Higher protein; Higher fibre,Higher energy; Higher sodium
+chicken soup,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+bean with frankfurters soup,1,Moderate,Higher protein; Lower sugar,Higher sodium
+pea soup,3,Recommended,Higher fibre; Lower sodium; Lower saturated fat,No caution rule triggered
+turkey soup,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+stockpot soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+hot sour soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+cheese soup,-1,Limit,Higher fibre,Higher sodium; Higher saturated fat
+cream of potato soup,1,Moderate,Higher fibre; Lower sugar,Higher sodium
+bean with bacon soup,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+fish stock,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+split pea soup with ham,1,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium
+beef broth soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+lentil soup with ham,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+tomato soup,0,Moderate,Lower saturated fat,Higher sodium
+fish broth,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+chili without beans canned,0,Moderate,Higher protein; Lower sugar,Higher sodium; Higher saturated fat
+minestrone soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+clam chowder soup,1,Moderate,Higher fibre; Lower saturated fat,Higher sodium
+tomato vegetable soup,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+cream of rice coup,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+cream of celery soup,0,Moderate,Lower sugar,Higher sodium
+chicken gravy,0,Moderate,Lower sugar,Higher sodium
+tomato rice soup,0,Moderate,Higher fibre; Lower saturated fat,Higher sugar; Higher sodium
+vegetable beef soup,3,Recommended,Higher protein; Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+tomato beef noodle soup,1,Moderate,Higher fibre; Lower sugar,Higher sodium
+oyster stew soup,0,Moderate,Lower sugar,Higher sodium
+ramen noodle soup dry,-2,Limit,Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+chicken noodle soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+chicken bouillon dry,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+cream of asparagus soup,0,Moderate,Lower sugar,Higher sodium
+turkey noodle soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+cream of shrimp soup,-1,Limit,Lower sugar,Higher sodium; Higher saturated fat
+bean with pork soup,0,Moderate,Higher protein; Higher fibre,Higher energy; Higher sodium
+chicken broth,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+beef broth powder,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+split pea soup,2,Moderate,Higher fibre; Lower saturated fat,No caution rule triggered
+escarole soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+chicken stock,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+tomato bisque soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+shark fin soup,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+onion soup,0,Moderate,Lower saturated fat,Higher sodium
+chicken gumbo soup,2,Moderate,Higher fibre; Lower sugar; Lower saturated fat,Higher sodium
+crab soup,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+tripe soup,1,Moderate,Higher protein; Lower sugar,Higher sodium
+little india little lunch,1,Moderate,Lower sugar; Lower sodium,Higher saturated fat
+original chicken sandwich chick fil a,1,Moderate,Lower sugar; Lower sodium,Higher saturated fat
+sausage mcmuffin mcdonalds,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+sausage mcgriddles mcdonalds,-3,Limit,Higher protein,Higher energy; Higher sugar; Higher sodium; Higher saturated fat
+crispy chicken drumstick kentucky fried chicken,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+chicken crispy drumsticks kentucky fried chicken,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+biscuit kentucky fried chicken,0,Moderate,Lower sugar,Higher sodium
+english muffin mcdonalds,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+french fries mcdonalds,1,Moderate,Higher fibre; Lower sugar,Higher energy
+hotdog,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+french fries burger king,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+original taco with beef cheese lettuce taco bell,1,Moderate,Lower sugar,No caution rule triggered
+hotdog with chili,1,Moderate,Higher protein; Lower sugar,Higher sodium
+chicken crispy wings kentucky fried chicken,1,Moderate,Lower sugar,No caution rule triggered
+egg white delight mcdonalds,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+french toast sticks burger king,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+mcchicken mcdonalds,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+nachos supreme taco bell,0,Moderate,Higher protein; Higher fibre; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+crispy chicken wing kentucky fried chicken,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+chicken strips burger king,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+crispy chicken breast kentucky fried chicken,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+sausage biscuit mcdonalds,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+sausage burrito mcdonalds,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+onion rings fried,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+onion rings burger king,-1,Limit,Lower sugar,Higher energy; Higher sodium
+turkey patty fried,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+hotcakes with syrup mcdonalds,-2,Limit,Lower saturated fat,Higher energy; Higher sugar; Higher sodium
+crispy chicken thigh kentucky fried chicken,1,Moderate,Higher protein; Lower sugar,Higher sodium
+corn dog,-1,Limit,No positive rule triggered,Higher sodium
+chicken box mcdonalds,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+potato wedges kentucky fried chicken,0,Moderate,Higher fibre; Lower sugar,Higher energy; Higher sodium
+scrambled eggs mcdonalds,2,Moderate,Lower sugar; Lower sodium,No caution rule triggered
+egg mcmuffin mcdonalds,1,Moderate,Higher protein; Lower sugar,Higher sodium
+nachos taco bell,0,Moderate,Higher fibre; Lower sugar,Higher energy; Higher sodium
+biscuit large mcdonalds,-2,Limit,Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+crispy chicken strips kentucky fried chicken,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+hotcakes mcdonalds,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+chicken crispy breast kentucky fried chicken,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+hotcakes sausage mcdonalds,-3,Limit,Higher protein,Higher energy; Higher sugar; Higher sodium; Higher saturated fat
+chicken mcnuggets mcdonalds,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+chips chipotle,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+biscuit mcdonalds,-1,Limit,Lower sugar,Higher sodium; Higher saturated fat
+rice bowl with chicken,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+spaghetti with meatballs,0,Moderate,Higher fibre,Higher sodium
+meat ravioli canned,0,Moderate,Higher fibre,Higher sodium
+cheese ravioli canned,1,Moderate,Higher fibre; Lower saturated fat,Higher sodium
+premium crispy chicken ranch blt sandwich mcdonalds,0,Moderate,Higher protein; Higher fibre,Higher energy; Higher sodium
+steak sandwich,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+cheeseburger burger king,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+cheeseburger mcdonalds,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+double cheeseburger,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+double hamburger,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+premium grilled chicken classic sandwich mcdonalds,0,Moderate,Higher protein; Lower saturated fat,Higher energy; Higher sodium
+big n tasty with cheese mcdonalds,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+premium grilled chicken club sandwich mcdonalds,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+quarter pounder mcdonalds,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+premium crispy chicken classic sandwich mcdonalds,0,Moderate,Higher protein; Higher fibre,Higher energy; Higher sodium
+veggie burger,4,Recommended,Higher protein; Higher fibre; Lower sugar; Lower saturated fat,No caution rule triggered
+quarter pounder with cheese mcdonalds,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+beef sandwich steak raw,1,Moderate,Lower sugar; Lower sodium,Higher saturated fat
+cheeseburger,-1,Limit,Higher protein,Higher sodium; Higher saturated fat
+premium grilled chicken ranch blt sandwich mcdonalds,-1,Limit,Higher protein,Higher energy; Higher sodium
+double whopper with cheese burger king,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+big mac mcdonalds,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+sandwich with cold cuts,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+filet o fish mcdonalds,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+hand breaded chicken tenders carls jr,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+grilled chicken sandwich wendys,0,Moderate,Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+sandwich with roast beef,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+hamburger burger king,0,Moderate,Higher protein,Higher sodium
+big n tasty mcdonalds,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+roast beef sandwich,-2,Limit,Higher protein,Higher energy; Higher sodium; Higher saturated fat
+roast beef sandwich with cheese,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+hamburger,0,Moderate,Higher protein,Higher sodium
+premium fish sandwich burger king,-1,Limit,Higher protein,Higher energy; Higher sodium
+whopper burger king,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+sandwich with tuna salad,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+original chicken sandwich burger king,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+double whopper burger king,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+premium crispy chicken club sandwich mcdonalds,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+hamburger mcdonalds,0,Moderate,Higher protein,Higher sodium
+pepperoni pizza dominos,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+sausage pizza,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+pepperoni pizza,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+pepperoni pizza pizza hut,1,Moderate,Higher protein; Lower sugar,Higher sodium
+cheese pizza pizza hut,1,Moderate,Higher protein; Lower sugar,Higher sodium
+cheese pizza,1,Moderate,Higher protein; Lower sugar,Higher sodium
+cheese pizza dominos,1,Moderate,Higher protein; Lower sugar,Higher sodium
+meat vegetable pizza,-1,Limit,Higher protein; Higher fibre,Higher energy; Higher sodium; Higher saturated fat
+sucker raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+northern pike raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy
+haddock cooked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+burbot cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+pollock cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy
+rainbow smelt raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+whitefish cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+walleye pike raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+carp cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+wolffish cooked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+snapper cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+roe cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+anchovy raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+herring raw,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+cod raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+tilapia raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+whiting cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+skipjack tuna cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,Higher energy
+salmon cooked,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+chum salmon cooked,1,Moderate,Higher protein; Lower sugar,Higher energy
+american shad cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,Higher energy
+shark cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+trout cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+swordfish raw,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+rainbow trout cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+fish sandwich with cheese,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+jellyfish dried,1,Moderate,Lower sugar; Lower saturated fat,Higher sodium
+mullet raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+halibut cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy
+lingcod raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+orange roughy cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+cisco raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+florida pompano cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+snapper raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+fish sandwich,-1,Limit,Higher protein,Higher energy; Higher sodium
+haddock raw,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+ocean perch raw,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+cuttlefish cooked,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+cod cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+seatrout raw,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+flounder raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+spot cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+walleye pike cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+perch raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+pumpkin seed sunfish raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+salt mackerel,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+mackerel cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+tilapia cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+drum raw,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+atlantic croaker fried,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+pumpkin seed sunfish cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+wolffish raw,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+bluefin tuna cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+scup cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+herring cooked,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+bluefish raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sheepshead cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+bass cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+pout cooked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+chinook salmon raw,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+rockfish raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+tilefish raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy
+scup raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sablefish cooked,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+tuna salad,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+coho salmon cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+roe raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sea bass raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+pink salmon cooked,1,Moderate,Higher protein; Lower sugar,Higher energy
+sockeye salmon cooked,1,Moderate,Higher protein; Lower sugar,Higher energy
+whitefish raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+greenland halibut cooked,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+northern pike cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy
+salmon raw,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+turbot cooked,1,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy; Higher sodium
+surimi,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+chinook salmon cooked,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+mullet cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+chum salmon raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+butterfish raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sea bass cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+greenland halibut raw,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+halibut raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy
+sturgeon cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+fish fillet fried,1,Moderate,Higher protein; Lower sugar,Higher sodium
+rainbow trout raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+pout raw,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+rainbow smelt cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+monkfish raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+trout raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+shark raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+burbot raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+dolphinfish cooked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+crayfish cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+dolphinfish raw,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+perch cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+cusk raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+bluefin tuna raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+milkfish cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+carp raw,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+sturgeon raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+orange roughy raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+catfish fried,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+cuttlefish raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+bass raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+flounder cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+milkfish raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+eel raw,2,Moderate,Higher protein; Lower sugar; Lower sodium,Higher energy
+catfish raw,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+fish sticks,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+coho salmon raw,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+monkfish cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+yellowtail cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,Higher energy
+yellowfin tuna cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+ling cooked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+eel cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sablefish raw,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+salmon nuggets,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+yellowtail raw,2,Moderate,Higher protein; Lower sugar; Lower sodium,Higher energy
+butterfish cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+caviar,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+pollock raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy
+catfish cooked,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+whiting raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+pink salmon raw,1,Moderate,Higher protein; Lower sugar,Higher energy
+yellowfin tuna raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+mackerel raw,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+turbot raw,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+cusk cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+atlantic croaker raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sucker cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+spot raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+drum cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+crayfish raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+tilefish cooked,1,Moderate,Higher protein; Lower sugar,Higher energy
+bluefish cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+grouper cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sheepshead raw,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+herring kippered,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+grouper raw,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+ocean perch cooked,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+ling raw,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+lingcod cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy
+florida pompano raw,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+rockfish cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+seatrout cooked,3,Recommended,Higher protein; Lower sugar; Lower sodium,No caution rule triggered
+sockeye salmon raw,1,Moderate,Higher protein; Lower sugar,Higher energy
+swordfish cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+american shad raw,1,Moderate,Higher protein; Lower sugar; Lower sodium,Higher energy; Higher saturated fat
+sardine canned in oil,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+anchovy canned in oil,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+salmon canned,-1,Limit,Higher protein; Lower sugar,Higher energy; Higher sodium; Higher saturated fat
+sardines in tomato sauce canned,2,Moderate,Higher protein; Lower sugar,No caution rule triggered
+sockeye salmon canned,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+tuna canned,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+pink salmon canned,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+cod canned,1,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy; Higher sodium
+eastern oyster canned,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+chum salmon canned,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher saturated fat
+tuna canned in oil,0,Moderate,Higher protein; Lower sugar,Higher energy; Higher sodium
+wild pink salmon oceans,2,Moderate,Lower sugar; Lower sodium; Lower saturated fat,Higher energy
+shrimp canned,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+alaska king crab raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+scallops fried,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+shrimp cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+clams fried,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+alaska king crab cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+scallops cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+squid fried,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+oyster raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+abalone,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+queen crab raw,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+whelk cooked,4,Recommended,Higher protein; Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+oyster cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+eastern oyster cooked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+blue mussels cooked,1,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher energy; Higher sodium
+octopus raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+spiny lobster cooked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+blue mussels raw,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+queen crab cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+dungeness crab cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+dungeness crab raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+shrimp fried,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+shrimp raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+blue crab cooked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+shrimp imitation,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+conch baked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+squid raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+scallop raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+lobster raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+scallop imitation,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+blue crab raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+whelk raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+spiny lobster raw,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+clams canned,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+lobster cooked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+eastern oyster fried,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+clams raw,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+octopus cooked,3,Recommended,Higher protein; Lower sugar; Lower saturated fat,No caution rule triggered
+eastern oyster raw,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+oyster fried,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+sturgeon smoked,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+chinook salmon smoked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+cisco smoked,3,Recommended,Lower sugar; Lower sodium; Lower saturated fat,No caution rule triggered
+haddock smoked,2,Moderate,Lower sugar; Lower saturated fat,No caution rule triggered
+whitefish smoked,2,Moderate,Higher protein; Lower sugar; Lower saturated fat,Higher sodium
+red salmon sockeye filets smoked,2,Moderate,Higher protein; Lower sugar; Lower sodium,Higher energy

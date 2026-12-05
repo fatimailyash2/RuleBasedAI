@@ -1,0 +1,25 @@
+Crisp decision-tree surrogate
+This is an approximation of the rule model output, not the original model rules.
+
+|--- sugars_g <= 2.95
+|   |--- sodium_g <= 0.20
+|   |   |--- saturated_fat_g <= 3.98
+|   |   |   |--- class: Recommended
+|   |   |--- saturated_fat_g >  3.98
+|   |   |   |--- class: Moderate
+|   |--- sodium_g >  0.20
+|   |   |--- saturated_fat_g <= 5.35
+|   |   |   |--- class: Moderate
+|   |   |--- saturated_fat_g >  5.35
+|   |   |   |--- class: Limit
+|--- sugars_g >  2.95
+|   |--- calories_kcal <= 289.50
+|   |   |--- calories_kcal <= 33.75
+|   |   |   |--- class: Recommended
+|   |   |--- calories_kcal >  33.75
+|   |   |   |--- class: Moderate
+|   |--- calories_kcal >  289.50
+|   |   |--- sugars_g <= 5.08
+|   |   |   |--- class: Moderate
+|   |   |--- sugars_g >  5.08
+|   |   |   |--- class: Limit

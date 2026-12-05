@@ -1,0 +1,22 @@
+Fuzzy decision-tree surrogate
+This is an approximation of the rule model output, not the original model rules.
+
+|--- sodium_g <= 0.75
+|   |--- saturated_fat_g <= 7.74
+|   |   |--- fiber_g <= 4.25
+|   |   |   |--- class: Moderate
+|   |   |--- fiber_g >  4.25
+|   |   |   |--- class: Moderate
+|   |--- saturated_fat_g >  7.74
+|   |   |--- fiber_g <= 6.41
+|   |   |   |--- class: Limit
+|   |   |--- fiber_g >  6.41
+|   |   |   |--- class: Moderate
+|--- sodium_g >  0.75
+|   |--- fiber_g <= 7.10
+|   |   |--- class: Limit
+|   |--- fiber_g >  7.10
+|   |   |--- protein_g <= 12.05
+|   |   |   |--- class: Limit
+|   |   |--- protein_g >  12.05
+|   |   |   |--- class: Moderate
