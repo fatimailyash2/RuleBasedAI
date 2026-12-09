@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.tree import DecisionTreeClassifier, plot_tree, export_text
-from sklearn.metrics import roc_curve, auc
+from sklearn.metrics import roc_curve, auc, confusion_matrix
 
 ALIASES = {
  'food':'food','caloric value':'calories_kcal','caloric value kcal':'calories_kcal',
@@ -223,6 +223,38 @@ def main():
     crisp=crisp_model(data); fuzzy=fuzzy_model(data)
     results=pd.concat([data.reset_index(drop=True),crisp,fuzzy],axis=1)
     results['category_agreement']=results.crisp_category.eq(results.fuzzy_category)
+
+    # CONFUSION MATRIX: compare fuzzy categories against crisp categories.
+    # The crisp model is used as the reference, not as independent ground truth.
+    category_order = ['Limit', 'Moderate', 'Recommended']
+    cm = confusion_matrix(
+        results['crisp_category'],
+        results['fuzzy_category'],
+        labels=category_order
+    )
+    cm_df = pd.DataFrame(
+        cm,
+        index=[f'Crisp: {label}' for label in category_order],
+        columns=[f'Fuzzy: {label}' for label in category_order]
+    )
+    cm_df.to_csv(outdir / 'confusion_matrix.csv')
+
+    fig, ax = plt.subplots(figsize=(7, 6))
+    image = ax.imshow(cm, cmap='Blues')
+    ax.set_xticks(range(len(category_order)), category_order)
+    ax.set_yticks(range(len(category_order)), category_order)
+    ax.set_xlabel('Fuzzy model classification')
+    ax.set_ylabel('Crisp model reference classification')
+    ax.set_title('Confusion Matrix: Fuzzy vs Crisp Model')
+    for row in range(cm.shape[0]):
+        for col in range(cm.shape[1]):
+            ax.text(col, row, f'{cm[row, col]}', ha='center', va='center')
+    fig.colorbar(image, ax=ax, label='Number of food records')
+    fig.tight_layout()
+    fig.savefig(outdir / 'confusion_matrix.png', dpi=180)
+    plt.close(fig)
+    print('Confusion matrix (rows = crisp reference, columns = fuzzy prediction):')
+    print(cm_df.to_string())
         # ROC CURVE: Compare fuzzy model scores against crisp model categories
 
     # Crisp categories are used as reference labels.
